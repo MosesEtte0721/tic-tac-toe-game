@@ -1,30 +1,21 @@
-﻿/*
-"""
-This is the main entry point of the Tic-Tac-Toe application. 
-It initializes the game and starts the game loop.
+/*
+This is the main entry point of the Tic-Tac-Toe application.
+It sets the console title, shows a welcome banner, initialises the game, and starts the loop.
 
-"""
+Enhancement:
+  - Console title and welcome banner added for a polished first impression.
 */
 using System;
-using System.IO;
-using Greetings;
-using ReadWriteFiles;
-
-// string text = "Hello World!";
-// string pathWrite = "write.txt";
-// string pathAppend = "append.txt";
-
-// HelloWorld.SayHello(text);
-// ReadWrite.WriteToFile(pathWrite, text);
-
-// string pathRead = "write.txt";
-// ReadWrite.ReadFromFile(pathRead);
-// ReadWrite.AppendToFile(pathAppend, "\nThis is an appended line.");
 
 class Program
 {
     static void Main()
     {
+        Console.Title = "Tic-Tac-Toe";
+        Console.WriteLine("================================");
+        Console.WriteLine("       TIC-TAC-TOE  🎮         ");
+        Console.WriteLine("================================\n");
+
         Game game = new Game();
         game.Play();
 
@@ -32,15 +23,3 @@ class Program
         Console.ReadLine();
     }
 }
-
-// Game game = new Game();
-// game.Play();
-
-// Console.WriteLine("\nGame finished. Press Enter to exit.");
-// Console.ReadLine();
-
-
-
-
-
-

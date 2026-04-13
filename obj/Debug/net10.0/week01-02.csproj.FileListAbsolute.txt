@@ -26,3 +26,4 @@ C:\CSE310\tic-tac-toe\bin\Debug\net10.0\week01-02.dll
 C:\CSE310\tic-tac-toe\bin\Debug\net10.0\week01-02.pdb
 C:\CSE310\tic-tac-toe\obj\Debug\net10.0\week01-02.genruntimeconfig.cache
 C:\CSE310\tic-tac-toe\obj\Debug\net10.0\ref\week01-02.dll
+C:\CSE310\tic-tac-toe\obj\Debug\net10.0\week01-02.sourcelink.json
